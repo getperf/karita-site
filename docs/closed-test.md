@@ -6,19 +6,21 @@
 
 **①〜③は、Android端末のGoogle Playで使用している同じGoogleアカウントで行ってください。**
 
-1. [karita Android テスターのGoogleグループ](https://groups.google.com/g/karita-android-testers)を開き、グループに参加します。
+1. Googleグループに参加します。次のどちらか一方で構いません。
+    - Discord「Androidクローズドテスト攻略組」から参加する方：[コミュニティ共通のGoogleグループ（AndroidClosedJP）](https://groups.google.com/g/AndroidClosedJP)。参加済みの方は②へ進みます。
+    - それ以外の方：[karita Android テスターのGoogleグループ](https://groups.google.com/g/karita-android-testers)
 2. [Google Playのテスト参加ページ](https://play.google.com/apps/testing/net.getperf.karita)を開き、テストへの参加を確定します。
 3. 参加画面にあるGoogle Playへのリンクからkaritaをインストールします。
 
 **Googleグループへの参加だけでは、テスト参加は完了しません。** 必ず②の手続きを行ってください。
 
-参加できない場合は、グループ・テスト参加ページ・Google Playで選んでいるアカウントを確認してください。解決しない場合は、表示されたメッセージを募集元のDiscordスレッドでお知らせください。
+参加できない場合は、グループ・テスト参加ページ・Google Playで選んでいるアカウントを確認してください。解決しない場合は、表示されたメッセージを[karita テストのアンケート](https://docs.google.com/forms/d/e/1FAIpQLSc8eWl6bRgsW01X4ZjHz1cAIGV3uSGmEz0dZIQ6MBS0LDBTxQ/viewform)または募集元のDiscordスレッドでお知らせください。
 
 ## 2. karitaを起動する
 
 ### Androidで初めて使う方
 
-karitaを起動し、画面の案内に沿って初回設定を進めます。Google Driveでの同期には、ご自身のGoogleアカウントを使用します。
+karitaを起動し、画面の案内に沿って初回設定を進めます。**初回設定ではGoogleアカウントでのサインインが必要です。** 記録はご自身のGoogle Driveのkarita専用領域に保存され、端末間の同期にも使います。
 
 初回設定後、「予約」「貸出し」「本棚」の各メニューをお試しください。実際に図書館で本を借りなくても操作を試せます。
 
@@ -34,7 +36,8 @@ karitaを起動し、画面の案内に沿って初回設定を進めます。Go
 
 ### 予約
 
-- ［カーリルで探す］から本を検索し、本の詳細ページを開きます。
+- 新しい本は［カーリルで探す］から追加します。本を検索し、本の詳細ページを開きます。
+- 予約画面に登録途中の本があるときは、カーリルを開く前に［予約画面で続ける］か［取り消してカーリルへ］を選びます。
 - Chromeの共有からkaritaに本を送り、届いた本の情報を確認します。
 - 予約する図書館を選び、図書館サイトで予約したら、karitaに戻って［予約した］で記録します。
 
@@ -53,6 +56,7 @@ karitaを起動し、画面の案内に沿って初回設定を進めます。Go
 ### 本棚
 
 - 登録した本を探し、読みたい本や読んだ本の記録を確認します。
+- ［予約中］［貸出中］で絞り込み、手続きの区分（予約中・貸出中）と図書館・日付が表示されることを確認します。
 - 読了状態、評価、レビューを変更し、保存後に開き直して確認します。
 
 [本棚・レビューを使う](guide/bookshelf.md)
